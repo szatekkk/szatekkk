@@ -1,10 +1,9 @@
 ## Hi there 👋
 
 - 🔭 I’m currently working on improving my programming skills  
-- 🌱 I’m currently learning **JavaScript**  
-- ⚙️ I create custom Websites
+- 🌱 I’m currently learning **Python**  
 
 
 
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
